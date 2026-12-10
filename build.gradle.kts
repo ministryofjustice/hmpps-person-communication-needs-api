@@ -1,7 +1,7 @@
 plugins {
   id("uk.gov.justice.hmpps.gradle-spring-boot") version "11.1.3"
-  kotlin("jvm") version "2.4.21"
-  kotlin("plugin.spring") version "2.4.21"
+  kotlin("jvm") version "2.5.0"
+  kotlin("plugin.spring") version "2.5.0"
   jacoco
   idea
 }
